@@ -1,3 +1,5 @@
+# Notice - If you run into crashes when trying to use the API, make sure you have `libthe_csk_collection.nro` installed, and run `cargo skyline update-std`
+
 # Introduction
 
 Welcome to the CSK Collection API wiki! Since the functions are pretty straight forward, I'll just be putting them all on the same page. Without further ado, let's start.
